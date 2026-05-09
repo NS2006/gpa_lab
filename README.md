@@ -57,8 +57,8 @@ You can use the following accounts to test the application's features immediatel
 php -S localhost:3000
 ```
 
-) 3. Accessing the Website:
-*) Open your browser and go to:
+**3. Accessing the Website:**
+* Open your browser and go to:
 ```
 http://localhost:3000
 ```
